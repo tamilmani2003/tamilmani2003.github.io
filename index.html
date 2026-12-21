@@ -464,7 +464,7 @@ const ME={
  github:'https://github.com/tamilmani2003',
  linkedin:'https://www.linkedin.com/in/ui-developer-tamilmani-murugan',            // paste your LinkedIn profile link here, e.g. 'https://www.linkedin.com/in/your-name'
  naukri:'',              // paste your Naukri profile link here (optional)
- resume:''               // e.g. 'Tamilmani_Resume.pdf' after you upload the PDF to this repo
+ resume:'Tamilmani_Murugan_Resume_Chennai.pdf'   // resume PDF in this repo
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
@@ -474,11 +474,11 @@ const ic=i=>`<svg class="ic"><use href="#i-${i}"/></svg>`;
 
 const soc=[['GitHub',ME.github,'gh'],['LinkedIn',ME.linkedin,'in'],['WhatsApp',wa,'wa'],['Email','mailto:'+ME.email,'mail']].filter(s=>s[1]);
 $('social').innerHTML=soc.map(([n,u,i])=>`<a href="${esc(u)}" aria-label="${n}" title="${n}">${ic(i)}</a>`).join('');
-if(ME.resume){$('cv').href=ME.resume;$('cv').hidden=false}
+if(ME.resume){$('cv').href=ME.resume;$('cv').setAttribute('download','Tamilmani_Murugan_Resume.pdf');$('cv').hidden=false}
 $('fab').href=wa;
 
-const ways=[['Email',ME.email,'mailto:'+ME.email,'mail'],['Phone',ME.phone,'tel:'+ME.phone.replace(/\s/g,''),'ph'],['WhatsApp — quickest reply','Chat on WhatsApp',wa,'wa'],['LinkedIn','View my profile',ME.linkedin,'in'],['Naukri','View my Naukri profile',ME.naukri,'doc'],['GitHub','tamilmani2003',ME.github,'gh']].filter(w=>w[2]);
-$('ways').innerHTML=ways.map(([s,t,u,i])=>`<a href="${esc(u)}">${ic(i)}<div><small>${esc(s)}</small><span>${esc(t)}</span></div></a>`).join('');
+const ways=[['Email',ME.email,'mailto:'+ME.email,'mail'],['Phone',ME.phone,'tel:'+ME.phone.replace(/\s/g,''),'ph'],['WhatsApp — quickest reply','Chat on WhatsApp',wa,'wa'],['LinkedIn','View my profile',ME.linkedin,'in'],['Naukri','View my Naukri profile',ME.naukri,'doc'],['GitHub','tamilmani2003',ME.github,'gh'],['Resume','Download PDF',ME.resume,'doc']].filter(w=>w[2]);
+$('ways').innerHTML=ways.map(([s,t,u,i])=>`<a href="${esc(u)}"${s==='Resume'?' download="Tamilmani_Murugan_Resume.pdf"':''}>${ic(i)}<div><small>${esc(s)}</small><span>${esc(t)}</span></div></a>`).join('');
 
 const svc=[
  ['Angular application development','Modern Angular apps with standalone components, signals, routing and a clean, reusable structure.'],
