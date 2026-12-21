@@ -366,6 +366,7 @@ nav .btn{min-height:42px;padding:0 18px}
 .card .tags{margin-top:auto;padding-top:6px}
 .card .links{margin-top:4px}
 @media(max-width:900px){.feat{grid-template-columns:1fr;padding:20px}}
+@media(min-width:1040px){.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);column-gap:32px;align-content:start;padding:26px 26px 26px 0}.card.wide .nm{grid-row:1/span 6;margin:-26px 0 -26px 0;display:flex;align-items:flex-end;font-size:34px;padding:26px 32px}.card.wide .tags{margin-top:0}.card.wide .r{justify-self:start}}
 </style>
 <section id="projects">
  <div class="wrap">
@@ -509,8 +510,8 @@ const pj=[
  {n:'VES',s:'Production app — Angular 13 → 21 upgrade',d:'Took a live production application across eight major Angular versions while keeping it running for users.',r:'Office project',b:['Upgraded step by step through each major version','Fixed breaking changes and outdated dependencies','Cleaned up UI issues found during the upgrade'],t:['Angular','TypeScript','RxJS','SCSS']},
  {n:'Artho PMS',s:'Practice-management software',d:'A practice-management product for clinics — scheduling, patient records and day-to-day operations.',r:'Office project',b:['Built and updated frontend screens','Worked with the team to fix UI issues'],t:['Angular','TypeScript','Bootstrap','REST API']},
  {n:'VET',s:'AI prompt engineering',d:'Designing, testing and refining prompts so AI features return accurate, consistent answers.',r:'Office project',b:['Wrote and iterated on prompts','Checked AI output quality'],t:['Prompt engineering','AI']},
- {n:'This portfolio',s:'Personal website',d:'Hand-written HTML, CSS and JavaScript — light and dark themes, scroll animations and a responsive layout, hosted on GitHub Pages.',r:'Personal project',b:[],t:['HTML','CSS','JavaScript'],l:['View source','https://github.com/tamilmani2003/tamilmani2003.github.io']}];
-$('pj').innerHTML=pj.map(p=>`<article class="card rv"><div class="nm">${esc(p.n)}</div><div class="sub">${esc(p.s)}</div><p>${esc(p.d)}</p><span class="r">${esc(p.r)}</span>${p.b.length?`<ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="tags">${tags(p.t)}</div>${p.l?`<div class="links"><a class="btn" href="${esc(p.l[1])}">${ic('gh')}${esc(p.l[0])}</a></div>`:''}</article>`).join('');
+ {n:'This portfolio',s:'Personal website',d:'Hand-written HTML, CSS and JavaScript — light and dark themes, scroll animations and a responsive layout, hosted on GitHub Pages. More projects are on the way — follow along on GitHub.',r:'Personal project',b:[],t:['HTML','CSS','JavaScript','GitHub Pages'],l:['View source','https://github.com/tamilmani2003/tamilmani2003.github.io'],w:1}];
+$('pj').innerHTML=pj.map(p=>`<article class="card rv${p.w?' wide':''}"><div class="nm">${esc(p.n)}</div><div class="sub">${esc(p.s)}</div><p>${esc(p.d)}</p><span class="r">${esc(p.r)}</span>${p.b.length?`<ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="tags">${tags(p.t)}</div>${p.l?`<div class="links"><a class="btn" href="${esc(p.l[1])}">${ic('gh')}${esc(p.l[0])}</a>${p.w?`<a class="btn main" href="${esc(ME.github)}">${ic('gh')}More on GitHub</a>`:''}</div>`:''}</article>`).join('');
 
 const types=['Frontend / Angular developer role','New Angular application','Business / company website','Landing page','Portfolio / personal website','Angular upgrade / migration','Dashboard or admin panel','Testing (Playwright)','Other'];
 $('ft').innerHTML=types.map(t=>`<option>${esc(t)}</option>`).join('');
