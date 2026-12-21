@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tamilmani Murugan | Frontend Developer (Angular) – Chennai</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
+<link rel="shortcut icon" href="favicon.svg?v=3">
 <meta name="claude:search" content="A one-page personal portfolio website for a frontend developer who works mainly with Angular, based in Chennai, India. Visitors read the intro, services, skills, experience and projects with screenshots, then get in touch by email, phone, WhatsApp or a contact form. Black and white design with a mint green accent, a code-card hero, light and dark themes. Also called a developer portfolio, personal site or resume website.">
 <meta name="description" content="Tamilmani Murugan – Frontend Developer (Angular) in Chennai, India. Angular apps, websites, Angular upgrades, responsive UI and testing.">
 <meta name="author" content="Tamilmani Murugan">
@@ -87,9 +88,10 @@ section{padding:88px 0}
 nav{position:sticky;top:0;z-index:20;background:linear-gradient(90deg,color-mix(in srgb,#8a5cff 9%,transparent),color-mix(in srgb,#ff3d8b 8%,transparent),color-mix(in srgb,#ff9a1f 9%,transparent)),color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px)}
 nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,#8a5cff,#ff3d8b,#ff9a1f);opacity:.7}
 nav .wrap{display:flex;align-items:center;gap:16px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk";font-weight:700;text-decoration:none;font-size:18px;margin-right:auto}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk";font-weight:700;text-decoration:none;font-size:18px;flex:1}
+.act{flex:1;display:flex;justify-content:flex-end;align-items:center;gap:12px}
 .logo b{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#8a5cff,#ff3d8b 50%,#ff9a1f);color:#fff;font-size:14px}
-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;justify-content:center}
 nav ul a{text-decoration:none;font-size:15px;font-weight:600;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent;transition:color .2s}
 nav ul a:hover,nav ul a.on{color:#ff3d8b;border-color:#ff3d8b}
 .iconbtn{width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center}
@@ -104,9 +106,11 @@ nav .btn{min-height:42px;padding:0 18px}
   <ul id="links">
    <li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
   </ul>
+  <div class="act">
   <button class="iconbtn" id="theme" aria-label="Switch theme"><svg class="ic"><use href="#i-moon"/></svg></button>
   <a class="btn main hire" href="#contact">Hire me</a>
   <button class="iconbtn" id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
  </div>
  <div id="prog"></div>
 </nav>
