@@ -68,7 +68,6 @@ section{padding:88px 0}
 </style>
 </head>
 <body>
-<div id="intro" aria-hidden="true"><div><b>TM</b><p>Tamilmani Murugan · Frontend Developer</p><i></i></div></div>
 <div id="cur" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></symbol>
@@ -566,12 +565,11 @@ if(!reduce&&matchMedia('(hover:hover)').matches){
  hl.addEventListener('mousemove',e=>{const r=hl.getBoundingClientRect();g.style.setProperty('--x',e.clientX-r.left+'px');g.style.setProperty('--y',e.clientY-r.top+'px')});
 }
 
-/* intro curtain: hold hero animations until it lifts */
-const intro=$('intro');
-if(reduce){intro.remove()}else{
- document.querySelectorAll('#home h1 .w,.hl>*:not(h1),.code pre .ln').forEach(e=>{e.style.animationPlayState='paused'});
- setTimeout(()=>{intro.classList.add('go');document.querySelectorAll('[style*="paused"]').forEach(e=>e.style.animationPlayState='');setTimeout(()=>intro.remove(),1000)},1300);
-}
+/* always open at the top; menu links scroll without changing the address */
+try{history.scrollRestoration='manual'}catch(e){}
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+scrollTo(0,0);addEventListener('load',()=>scrollTo(0,0));
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);const el=id?document.getElementById(id):null;e.preventDefault();(el||document.body).scrollIntoView({behavior:reduce?'auto':'smooth'});if(!el)scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
 /* tag pop stagger */
 document.querySelectorAll('.sk .tag').forEach((t,i,a)=>t.style.animationDelay=(.15+[...t.parentNode.children].indexOf(t)*.06)+'s');
 
