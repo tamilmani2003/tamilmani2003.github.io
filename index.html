@@ -447,6 +447,19 @@ form .btn{background:#0b0b0c;color:#fff;border-color:#0b0b0c;justify-self:start}
 #experience{background:radial-gradient(500px 360px at 90% 20%,#1f7bff33,transparent 70%),radial-gradient(500px 360px at 5% 90%,#12a05c33,transparent 70%),var(--dark)!important}
 #projects{background:radial-gradient(600px 420px at 0% 0%,color-mix(in srgb,var(--c3) 40%,transparent),transparent 70%),radial-gradient(600px 420px at 100% 60%,color-mix(in srgb,var(--c1) 40%,transparent),transparent 70%),var(--bg)}
 #contact{background:linear-gradient(130deg,var(--c1),var(--c2),var(--c6),var(--c1))!important;background-size:300% 300%!important;animation:bgmove 16s ease infinite}
+#about,#services,#skills,#experience,#projects{position:relative;isolation:isolate;overflow:hidden}
+#about::before,#services::before,#skills::before,#experience::before,#projects::before,#about::after,#services::after,#skills::after,#experience::after,#projects::after{content:"";position:absolute;width:min(560px,80vw);aspect-ratio:1;border-radius:50%;filter:blur(90px);opacity:.5;z-index:-1;pointer-events:none}
+#about::before,#services::before,#skills::before,#experience::before,#projects::before{top:-160px;left:-160px;animation:roam 24s ease-in-out infinite alternate}
+#about::after,#services::after,#skills::after,#experience::after,#projects::after{bottom:-160px;right:-160px;animation:roam2 28s ease-in-out infinite alternate}
+#about::before{background:var(--c2)}#about::after{background:var(--c5)}
+#services::before{background:var(--c1)}#services::after{background:var(--c3)}
+#skills::before{background:var(--c6)}#skills::after{background:var(--c4)}
+#projects::before{background:var(--c3)}#projects::after{background:var(--c2)}
+#experience::before{background:#1f7bff;opacity:.22}#experience::after{background:#12a05c;opacity:.22}
+:root[data-theme=dark] :is(#about,#services,#skills,#projects)::before,:root[data-theme=dark] :is(#about,#services,#skills,#projects)::after{opacity:.18}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) :is(#about,#services,#skills,#projects)::before,:root:not([data-theme=light]) :is(#about,#services,#skills,#projects)::after{opacity:.18}}
+@keyframes roam{0%{transform:translate(0,0) scale(1)}50%{transform:translate(38vw,18vh) scale(1.2)}100%{transform:translate(12vw,40vh) scale(.9)}}
+@keyframes roam2{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-36vw,-22vh) scale(1.15)}100%{transform:translate(-10vw,-38vh) scale(.95)}}
 footer{background:var(--dark);color:#a9abb0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:24px 200px 24px 20px}@media(max-width:600px){footer .wrap{padding:24px 20px 90px}}
 .fab{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;background:#25d366;color:#fff;text-decoration:none;border-radius:999px;padding:12px 16px;font-weight:600;font-size:14px;box-shadow:0 12px 30px -10px #0008}
