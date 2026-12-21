@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tamilmani Murugan — Angular Developer</title>
+  <meta name="description" content="Tamilmani Murugan — Angular developer building responsive web apps with Angular, TypeScript, .NET and Playwright.">
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- Link preview (LinkedIn, WhatsApp, X, Slack) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tamilmani Murugan — Angular Developer">
+  <meta property="og:description" content="Portfolio — projects, skills and contact. Angular · TypeScript · .NET · Playwright.">
+  <meta property="og:url" content="https://tamilmani2003.github.io/">
+  <meta property="og:image" content="https://tamilmani2003.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Apply saved theme before paint to avoid a flash -->
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+  </script>
+</head>
+<body>
+
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark">TM</span>
+        <span class="brand-name">Tamilmani</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+          <i class="bi bi-moon-stars-fill"></i>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal"><span class="dot"></span> Available for opportunities</p>
+        <h1 class="reveal">Hi, I'm <span class="gradient-text">Tamilmani Murugan</span></h1>
+        <p class="hero-role reveal">Angular Developer</p>
+        <p class="hero-lead reveal">
+          I build fast, responsive web apps with Angular and TypeScript — backed by
+          .NET APIs, covered by Playwright tests and shipped through CI/CD.
+        </p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#projects">View my work <i class="bi bi-arrow-right"></i></a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-social reveal">
+          <a href="https://github.com/tamilmani2003" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="mailto:thamilmanimurugan2003@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="reveal">
+          <p class="section-kicker">About me</p>
+          <h2>Turning ideas into clean, usable web apps</h2>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            I'm a developer who enjoys building products end to end. Most of my work is in
+            <strong>Angular</strong> — standalone components, RxJS and responsive layouts that work just as well
+            on a phone as on a desktop.
+          </p>
+          <p>
+            Beyond the front end, I work with <strong>ASP.NET Core</strong> APIs, write
+            <strong>Playwright</strong> end-to-end tests, and set up build &amp; deploy pipelines with
+            Azure DevOps and GitHub Actions. I've also packaged Angular apps for Android with Capacitor.
+          </p>
+          <ul class="about-points">
+            <li><i class="bi bi-lightning-charge-fill"></i> Responsive, mobile-first UI</li>
+            <li><i class="bi bi-shield-check"></i> Automated end-to-end testing</li>
+            <li><i class="bi bi-rocket-takeoff-fill"></i> CI/CD &amp; cloud deployment</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Skills</p>
+          <h2>Tools I work with</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="bi bi-window-stack"></i></div>
+            <h3>Frontend</h3>
+            <ul class="chips">
+              <li>Angular</li><li>TypeScript</li><li>RxJS</li><li>JavaScript</li>
+              <li>HTML5</li><li>CSS3</li><li>Bootstrap 5</li><li>Chart.js</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="bi bi-hdd-stack"></i></div>
+            <h3>Backend</h3>
+            <ul class="chips">
+              <li>ASP.NET Core</li><li>C#</li><li>REST APIs</li><li>SQL Server</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="bi bi-bug"></i></div>
+            <h3>Testing</h3>
+            <ul class="chips">
+              <li>Playwright</li><li>E2E testing</li><li>API mocking</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-icon"><i class="bi bi-cloud-arrow-up"></i></div>
+            <h3>DevOps &amp; Tools</h3>
+            <ul class="chips">
+              <li>Git</li><li>GitHub Actions</li><li>Azure DevOps</li><li>Azure App Service</li>
+              <li>Capacitor (Android)</li><li>VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Projects</p>
+          <h2>Things I've built</h2>
+        </div>
+
+        <article class="project-feature reveal">
+          <a class="project-media" href="https://tamilmani2003.github.io/Employee-Profile-Application/" target="_blank" rel="noopener">
+            <img src="assets/employee-portal.png" alt="Employee Portal dashboard screenshot" width="1440" height="900" loading="lazy">
+            <img class="project-phone" src="assets/employee-portal-mobile.png" alt="Employee Portal on mobile" width="390" height="844" loading="lazy">
+          </a>
+          <div class="project-body">
+            <p class="project-label">Featured project</p>
+            <h3>Employee Portal</h3>
+            <p>
+              A complete employee management app: a dashboard with live stats, employee add / edit / delete
+              with photo upload, attendance tracking and monthly reports exported to PDF, CSV and Excel.
+              Fully responsive, with a dedicated mobile layout and bottom navigation.
+            </p>
+            <ul class="chips chips-sm">
+              <li>Angular 21</li><li>TypeScript</li><li>RxJS</li><li>Bootstrap 5</li><li>Chart.js</li><li>jsPDF</li><li>GitHub Actions</li>
+            </ul>
+            <div class="project-links">
+              <a class="btn btn-primary" href="https://tamilmani2003.github.io/Employee-Profile-Application/" target="_blank" rel="noopener">
+                <i class="bi bi-box-arrow-up-right"></i> Live demo
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/tamilmani2003/Employee-Profile-Application" target="_blank" rel="noopener">
+                <i class="bi bi-github"></i> Source code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-card-icon"><i class="bi bi-person-badge"></i></div>
+            <h3>This portfolio</h3>
+            <p>Hand-written HTML, CSS and JavaScript — dark mode, scroll animations and a responsive layout, deployed on GitHub Pages.</p>
+            <ul class="chips chips-sm"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="text-link" href="https://github.com/tamilmani2003/tamilmani2003.github.io" target="_blank" rel="noopener">
+              View source <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+          <article class="project-card project-card-soon reveal">
+            <div class="project-card-icon"><i class="bi bi-hourglass-split"></i></div>
+            <h3>More coming soon</h3>
+            <p>New projects are on the way. Follow along on GitHub to see what I'm building next.</p>
+            <a class="text-link" href="https://github.com/tamilmani2003" target="_blank" rel="noopener">
+              GitHub profile <i class="bi bi-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact reveal">
+        <p class="section-kicker">Contact</p>
+        <h2>Let's build something together</h2>
+        <p class="contact-lead">
+          Have a role, a project or just want to say hi? My inbox is always open.
+        </p>
+        <a class="btn btn-primary btn-lg" href="mailto:thamilmanimurugan2003@gmail.com">
+          <i class="bi bi-envelope-fill"></i> thamilmanimurugan2003@gmail.com
+        </a>
+        <div class="contact-links">
+          <a href="https://github.com/tamilmani2003" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Tamilmani Murugan</p>
+      <a href="#top">Back to top <i class="bi bi-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
