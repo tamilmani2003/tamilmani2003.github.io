@@ -180,14 +180,14 @@ nav .btn{min-height:42px;padding:0 18px}
           <span class="s">'Bootstrap'</span>, <span class="s">'SCSS'</span>],
   testing: <span class="s">'Playwright'</span>,
   shipped: <span class="p">'Angular 13 → 21'</span>,
-  alsoDoes: [<span class="s">'Prompt engineering'</span>, <span class="s">'Wix'</span>],
+  alsoDoes: [<span class="s">'Prompt engineering'</span>, <span class="s">'AI tools'</span>],
   openToWork: <span class="b">true</span> <span class="c">// say hi 👋</span>
 };</pre>
   </div>
   <div class="stats">
    <div><b data-n="1.5" data-s="+">1.5+</b><span>Years building Angular apps</span></div>
    <div><b>13→21</b><span>Production Angular upgrade</span></div>
-   <div><b data-n="6">6</b><span>Projects shipped or in progress</span></div>
+   <div><b data-n="5">5</b><span>Projects shipped or in progress</span></div>
    <div><b data-n="100" data-s="%">100%</b><span>Remote-ready</span></div>
   </div>
  </div>
@@ -489,14 +489,13 @@ const svc=[
  ['Dashboards & reports','Admin dashboards with charts, tables and PDF / CSV / Excel exports.'],
  ['End-to-end testing','Playwright tests that catch bugs before your users do.'],
  ['Deployment & hosting','Get your site live on GitHub Pages or Azure, with automatic deploys through CI/CD.'],
- ['Wix websites','Wix sites with bookings and forms, set up and customised for your business.'],
  ['AI prompt engineering','Writing and refining prompts so AI tools give reliable, useful results.']];
 $('svc').innerHTML=svc.map(([h,p],i)=>`<div class="svc rv"><div class="n">${String(i+1).padStart(2,'0')}</div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
 
 const hot=['Angular','TypeScript','HTML5','CSS3 / SCSS','Bootstrap 5','Responsive design'];
 const sk=[
  ['Frontend','',['Angular','TypeScript','RxJS','JavaScript (ES6+)','HTML5','CSS3 / SCSS']],
- ['UI & charts','',['Bootstrap 5','Responsive design','Chart.js','jsPDF','Wix']],
+ ['UI & charts','',['Bootstrap 5','Responsive design','Chart.js','jsPDF']],
  ['Testing','',['Playwright','E2E testing','API mocking']],
  ['DevOps & tools','',['Git','GitHub Actions','Azure DevOps','Azure App Service','Capacitor (Android)','VS Code']],
  ['Backend','working knowledge',['ASP.NET Core','REST APIs','SQL Server']],
@@ -509,12 +508,10 @@ const pj=[
  {n:'VES',s:'Production app — Angular 13 → 21 upgrade',d:'Took a live production application across eight major Angular versions while keeping it running for users.',r:'Office project',b:['Upgraded step by step through each major version','Fixed breaking changes and outdated dependencies','Cleaned up UI issues found during the upgrade'],t:['Angular','TypeScript','RxJS','SCSS']},
  {n:'Artho PMS',s:'Practice-management software',d:'A practice-management product for clinics — scheduling, patient records and day-to-day operations.',r:'Office project',b:['Built and updated frontend screens','Worked with the team to fix UI issues'],t:['Angular','TypeScript','Bootstrap','REST API']},
  {n:'VET',s:'AI prompt engineering',d:'Designing, testing and refining prompts so AI features return accurate, consistent answers.',r:'Office project',b:['Wrote and iterated on prompts','Checked AI output quality'],t:['Prompt engineering','AI']},
- {n:'Wandering Wings',s:'Trip profit & ledger app',d:'An offline app for trips where goods are bought abroad and sold in India — tracks costs, profit and ledgers.',r:'Client project',b:['Simple screens for staff with basic English','Runs offline on one laptop with local storage'],t:['JavaScript','HTML5','CSS3','Local storage']},
- {n:'Room To Breathe',s:'Booking website',d:'A Wix booking website with an online intake form for clients.',r:'Freelance',b:['Set up Wix Bookings and the intake form','Designed the site pages'],t:['Wix','Wix Bookings']},
  {n:'This portfolio',s:'Personal website',d:'Hand-written HTML, CSS and JavaScript — light and dark themes, scroll animations and a responsive layout, hosted on GitHub Pages.',r:'Personal project',b:[],t:['HTML','CSS','JavaScript'],l:['View source','https://github.com/tamilmani2003/tamilmani2003.github.io']}];
 $('pj').innerHTML=pj.map(p=>`<article class="card rv"><div class="nm">${esc(p.n)}</div><div class="sub">${esc(p.s)}</div><p>${esc(p.d)}</p><span class="r">${esc(p.r)}</span>${p.b.length?`<ul>${p.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="tags">${tags(p.t)}</div>${p.l?`<div class="links"><a class="btn" href="${esc(p.l[1])}">${ic('gh')}${esc(p.l[0])}</a></div>`:''}</article>`).join('');
 
-const types=['Frontend / Angular developer role','New Angular application','Business / company website','Landing page','Portfolio / personal website','Angular upgrade / migration','Dashboard or admin panel','Wix website','Testing (Playwright)','Other'];
+const types=['Frontend / Angular developer role','New Angular application','Business / company website','Landing page','Portfolio / personal website','Angular upgrade / migration','Dashboard or admin panel','Testing (Playwright)','Other'];
 $('ft').innerHTML=types.map(t=>`<option>${esc(t)}</option>`).join('');
 $('f').addEventListener('submit',e=>{
  e.preventDefault();
